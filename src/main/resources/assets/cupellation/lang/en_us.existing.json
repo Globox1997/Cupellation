@@ -13,7 +13,7 @@
   "item.cupellation.clay_mold.tooltip.2": "Right click with an item to imprint shape",
   "item.cupellation.brick_mold.tooltip.single_use": "Single Use",
   "item.cupellation.handbook": "Cupellation Handbook",
-  "item.cupellation.patchouli_book.tooltip": "Patchouli mod is required!",
+  "item.cupellation.patchouli_book.tooltip": "Patchouli or Lavender mod is required!",
 
   "block.cupellation.smelter": "Smelter",
   "block.cupellation.smelter.slag": "Slag",

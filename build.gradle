@@ -14,6 +14,7 @@ repositories {
 	maven { url "https://maven.shedaniel.me/" }
 	maven { url "https://maven.terraformersmc.com/" }
 	maven { url "https://api.modrinth.com/maven" }
+	maven { url "https://maven.wispforest.io/releases/" }
 }
 
 fabricApi {
@@ -42,6 +43,13 @@ dependencies {
 	}
 	// Patchouli
 	modCompileOnly ('maven.modrinth:patchouli:1.21.1-93-fabric') {
+		exclude(group: "net.fabricmc.fabric-api")
+	}
+	// Lavender
+	modCompileOnly ('io.wispforest:lavender:0.1.15+1.21') {
+		exclude(group: "net.fabricmc.fabric-api")
+	}
+	modCompileOnly ('io.wispforest:owo-lib:0.12.10+1.21') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
 }
